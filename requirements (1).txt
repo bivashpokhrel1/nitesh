@@ -1,0 +1,27 @@
+# GymMate – Food & Gym Equipment Detector
+# =========================================
+# Install with: pip install -r requirements.txt
+# Then run    : streamlit run app.py
+
+# ── Core framework ──────────────────────────
+streamlit>=1.35.0
+
+# ── Object detection (YOLOv8) ───────────────
+ultralytics>=8.2.0          # Includes YOLOv8; auto-downloads yolov8n.pt on first run
+
+# ── Deep learning backend ───────────────────
+torch>=2.2.0                # PyTorch CPU build (GPU optional — see note below)
+torchvision>=0.17.0
+
+# ── Computer vision & image processing ──────
+opencv-python-headless>=4.9.0   # Headless build for server / Streamlit Cloud
+Pillow>=10.3.0              # PIL – image open, draw, convert
+
+# ── Numerical computing ─────────────────────
+numpy>=1.26.0
+
+# ── (Optional) GPU support ──────────────────
+# If running on a CUDA machine, replace the torch lines above with:
+#   torch>=2.2.0+cu121
+#   torchvision>=0.17.0+cu121
+# and install from: https://download.pytorch.org/whl/cu121
